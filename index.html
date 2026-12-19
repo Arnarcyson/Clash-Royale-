@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mineiro AI Live PRO</title>
+<style>
+body {
+  background:#090d18;
+  color:white;
+  font-family:Arial;
+  text-align:center;
+  padding:20px;
+}
+h1 {color:#f5c542}
+.panel {
+  background:#18243a;
+  padding:20px;
+  border-radius:15px;
+  margin:15px auto;
+  max-width:400px;
+}
+button {
+  background:#e5b936;
+  border:0;
+  padding:13px;
+  border-radius:9px;
+  font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<h1>👑 MINEIRO AI LIVE PRO</h1>
+<p>Assistente estratégico de Clash Royale</p>
+
+<div class="panel">
+<h2>⚡ Análise de partida</h2>
+<p id="status">Aguardando partida...</p>
+<button onclick="analisar()">INICIAR ANÁLISE</button>
+</div>
+
+<div class="panel">
+<h2>🧠 Recomendações</h2>
+<p id="resposta">Aguardando informações.</p>
+</div>
+
+<script>
+function analisar() {
+ document.getElementById("status").innerText =
+ "Sistema de análise iniciado.";
+
+ document.getElementById("resposta").innerText =
+ "Envie imagens da partida para análise estratégica.";
+}
+</script>
+
+  
+</body>
+</html>
